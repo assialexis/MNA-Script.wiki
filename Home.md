@@ -1,0 +1,2 @@
+Welcome to the MNA-Script wiki!
+![](notion://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fb6ce79c2-40f2-4250-8986-c482176da604%2F61uhfxp75jt51.jpg?table=block&id=398d78f6-fc33-4b1f-b7b7-4de7b3128ccb&spaceId=71c45051-adbb-4968-b1b5-929d9972615a&width=3840&userId=bb1a956a-09e0-4e55-909b-4dac7a1a3254&cache=v2)
