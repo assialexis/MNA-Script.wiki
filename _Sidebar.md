@@ -1,1 +1,1 @@
-* [Home] (https://github.com/alexhatake/MNA-Script/wiki)
+* [Home](https://github.com/alexhatake/MNA-Script/wiki)
